@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\bin\Debug\net10.0\StructMiniChallenge.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\bin\Debug\net10.0\StructMiniChallenge.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\bin\Debug\net10.0\StructMiniChallenge.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\bin\Debug\net10.0\StructMiniChallenge.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\bin\Debug\net10.0\StructMiniChallenge.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\refint\StructMiniChallenge.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\StructMiniChallenge.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructMiniChallenge\obj\Debug\net10.0\ref\StructMiniChallenge.dll

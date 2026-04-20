@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\bin\Debug\net10.0\CarPositionStructDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\bin\Debug\net10.0\CarPositionStructDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\bin\Debug\net10.0\CarPositionStructDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\bin\Debug\net10.0\CarPositionStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\bin\Debug\net10.0\CarPositionStructDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\refint\CarPositionStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\CarPositionStructDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\CarPositionStructDemo\obj\Debug\net10.0\ref\CarPositionStructDemo.dll

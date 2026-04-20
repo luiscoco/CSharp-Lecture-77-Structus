@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\bin\Debug\net10.0\StructDefaultValuesDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\bin\Debug\net10.0\StructDefaultValuesDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\bin\Debug\net10.0\StructDefaultValuesDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\bin\Debug\net10.0\StructDefaultValuesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\bin\Debug\net10.0\StructDefaultValuesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\refint\StructDefaultValuesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\StructDefaultValuesDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructDefaultValuesDemo\obj\Debug\net10.0\ref\StructDefaultValuesDemo.dll

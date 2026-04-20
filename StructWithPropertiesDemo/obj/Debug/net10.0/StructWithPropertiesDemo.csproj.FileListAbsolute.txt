@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\bin\Debug\net10.0\StructWithPropertiesDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\bin\Debug\net10.0\StructWithPropertiesDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\bin\Debug\net10.0\StructWithPropertiesDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\bin\Debug\net10.0\StructWithPropertiesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\bin\Debug\net10.0\StructWithPropertiesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\refint\StructWithPropertiesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\StructWithPropertiesDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructWithPropertiesDemo\obj\Debug\net10.0\ref\StructWithPropertiesDemo.dll

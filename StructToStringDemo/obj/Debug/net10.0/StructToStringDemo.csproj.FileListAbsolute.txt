@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\bin\Debug\net10.0\StructToStringDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\bin\Debug\net10.0\StructToStringDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\bin\Debug\net10.0\StructToStringDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\bin\Debug\net10.0\StructToStringDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\bin\Debug\net10.0\StructToStringDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\refint\StructToStringDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\StructToStringDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructToStringDemo\obj\Debug\net10.0\ref\StructToStringDemo.dll

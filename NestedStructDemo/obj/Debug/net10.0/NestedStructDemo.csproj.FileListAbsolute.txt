@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\bin\Debug\net10.0\NestedStructDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\bin\Debug\net10.0\NestedStructDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\bin\Debug\net10.0\NestedStructDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\bin\Debug\net10.0\NestedStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\bin\Debug\net10.0\NestedStructDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\refint\NestedStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\NestedStructDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\NestedStructDemo\obj\Debug\net10.0\ref\NestedStructDemo.dll

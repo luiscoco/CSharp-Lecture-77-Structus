@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\bin\Debug\net10.0\ImmutableStructDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\bin\Debug\net10.0\ImmutableStructDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\bin\Debug\net10.0\ImmutableStructDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\bin\Debug\net10.0\ImmutableStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\bin\Debug\net10.0\ImmutableStructDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\refint\ImmutableStructDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ImmutableStructDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\ImmutableStructDemo\obj\Debug\net10.0\ref\ImmutableStructDemo.dll

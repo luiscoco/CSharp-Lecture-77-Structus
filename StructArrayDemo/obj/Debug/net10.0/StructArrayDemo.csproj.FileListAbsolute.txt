@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\bin\Debug\net10.0\StructArrayDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\bin\Debug\net10.0\StructArrayDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\bin\Debug\net10.0\StructArrayDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\bin\Debug\net10.0\StructArrayDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\bin\Debug\net10.0\StructArrayDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\refint\StructArrayDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\StructArrayDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructArrayDemo\obj\Debug\net10.0\ref\StructArrayDemo.dll

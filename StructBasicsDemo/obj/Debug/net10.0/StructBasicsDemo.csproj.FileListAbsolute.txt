@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\bin\Debug\net10.0\StructBasicsDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\bin\Debug\net10.0\StructBasicsDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\bin\Debug\net10.0\StructBasicsDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\bin\Debug\net10.0\StructBasicsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\bin\Debug\net10.0\StructBasicsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\refint\StructBasicsDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\StructBasicsDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 77 Structus\StructBasicsDemo\obj\Debug\net10.0\ref\StructBasicsDemo.dll
